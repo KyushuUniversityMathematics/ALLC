@@ -3,7 +3,7 @@ from allc.node import *
 from collections import OrderedDict
 import math
 
-LpVariable.__truediv__ = LpVariable.__div__
+# LpVariable.__truediv__ = LpVariable.__div__
  
 def visit_helper(node, func, visitor=None):
     if not isinstance(node, Node):
